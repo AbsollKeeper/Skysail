@@ -11,7 +11,7 @@ namespace Skysail
     {
         public const string GUID = "felih.Skysail";
         public const string NAME = "Skysail";
-        public const string VERSION = "0.1.0";
+        public const string VERSION = "0.1.1";
 
         internal static ManualLogSource Log;
         internal static ConfigEntry<float> MinHeight;

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1
+
+- New icon. / Ícone novo.
+- Author is now Absoll, and the GitHub links moved to github.com/AbsollKeeper (the old ones still redirect). / O autor agora é Absoll, e os links do GitHub foram para github.com/AbsollKeeper (os antigos ainda redirecionam).
+- No changes in the game. / Nada muda no jogo.
+
 ## 0.1.0
 - First release: glide with any cape. Press Jump in the air to open, Jump again to close; W dives, S brakes, the glide turns where you look.
 - Primeira versão: plane com qualquer capa. Aperte Pular no ar para abrir e de novo para fechar; W mergulha, S freia, o voo vira para onde você olha.
